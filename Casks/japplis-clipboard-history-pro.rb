@@ -12,6 +12,8 @@ cask "japplis-clipboard-history-pro" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Japplis Clipboard History Pro.app"
 
   uninstall quit: "com.japplis.clipboardhistory.ClipboardHistoryPro"

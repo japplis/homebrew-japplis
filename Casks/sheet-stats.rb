@@ -12,6 +12,8 @@ cask "sheet-stats" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Sheet Stats.app"
 
   uninstall quit: "com.japplis.sheetstats.SheetStats"

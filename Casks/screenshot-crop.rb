@@ -12,6 +12,8 @@ cask "screenshot-crop" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Screenshot Crop.app"
 
   uninstall quit: "com.japplis.screenshotcrop.ScreenshotCrop"

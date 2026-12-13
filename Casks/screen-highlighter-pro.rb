@@ -12,6 +12,8 @@ cask "screen-highlighter-pro" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Screen Highlighter Pro.app"
 
   uninstall quit: "com.japplis.screenhighlighter.ScreenHighlighterPro"

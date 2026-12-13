@@ -12,6 +12,8 @@ cask "japplis-toolbox" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Japplis Toolbox.app"
 
   uninstall quit: "com.japplis.toolbox.Toolbox"

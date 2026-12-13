@@ -12,6 +12,8 @@ cask "m2-repo-cleaner" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "M2 Repo Cleaner.app"
 
   uninstall quit: "com.japplis.antcommander.m2repocleaner.M2RepoCleaner"

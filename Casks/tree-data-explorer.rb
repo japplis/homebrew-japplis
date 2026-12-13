@@ -12,6 +12,8 @@ cask "tree-data-explorer" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Tree Data Explorer.app"
 
   uninstall quit: "com.japplis.treedataexplorer.TreeDataExplorer"

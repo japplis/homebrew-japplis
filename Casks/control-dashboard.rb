@@ -12,6 +12,8 @@ cask "control-dashboard" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Control Dashboard.app"
 
   uninstall quit: "com.japplis.controldashboard.ControlDashboard"

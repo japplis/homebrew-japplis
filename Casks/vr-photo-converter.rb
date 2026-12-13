@@ -12,6 +12,8 @@ cask "vr-photo-converter" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "VR Photo Converter.app"
 
   uninstall quit: "com.japplis.vrphotoconverter.VRPhotoConverter"

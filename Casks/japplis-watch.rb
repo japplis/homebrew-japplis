@@ -12,6 +12,8 @@ cask "japplis-watch" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Japplis Watch.app"
 
   uninstall quit: "com.japplis.watch.Watch"

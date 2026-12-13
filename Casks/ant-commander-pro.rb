@@ -12,6 +12,8 @@ cask "ant-commander-pro" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Ant Commander Pro.app"
 
   uninstall quit: "com.japplis.antcommander.AntCommanderPro"

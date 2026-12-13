@@ -12,6 +12,8 @@ cask "directory-crop" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Directory Crop.app"
 
   uninstall quit: "com.japplis.screenshotcrop.DirectoryCrop"

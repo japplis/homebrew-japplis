@@ -12,6 +12,8 @@ cask "the-desktop-watchmaker" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "The Desktop Watchmaker.app"
 
   uninstall quit: "com.japplis.desktopwatchmaker.DesktopWatchmaker"

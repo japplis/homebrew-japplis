@@ -12,6 +12,8 @@ cask "sheet-viewer" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Sheet Viewer.app"
 
   uninstall quit: "com.japplis.sheetviewer.SheetViewer"

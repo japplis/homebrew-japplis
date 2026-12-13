@@ -12,6 +12,8 @@ cask "post-on-screen" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Post On Screen.app"
 
   uninstall quit: "com.japplis.postonscreen.PostOnScreen"

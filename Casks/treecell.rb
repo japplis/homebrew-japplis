@@ -12,6 +12,8 @@ cask "treecell" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Treecell.app"
 
   uninstall quit: "com.japplis.treecell.Treecell"

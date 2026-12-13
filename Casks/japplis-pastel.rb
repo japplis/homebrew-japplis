@@ -12,6 +12,8 @@ cask "japplis-pastel" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Japplis Pastel.app"
 
   uninstall quit: "com.japplis.decoration.Pastel"

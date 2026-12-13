@@ -12,6 +12,8 @@ cask "japplis-website-optimizer" do
     regex(/^([0-9a-z.-]+)$/i)
   end
 
+  depends_on :macos
+
   app "Japplis Website Optimizer.app"
 
   uninstall quit: "com.japplis.websiteoptimizer.WebsiteOptimizer"
