@@ -9,7 +9,7 @@ cask "treecell" do
 
   livecheck do
     url "https://www.japplis.com/treecell/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Treecell.app"

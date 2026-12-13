@@ -9,7 +9,7 @@ cask "m2-repo-cleaner" do
 
   livecheck do
     url "https://www.antcommander.com/m2-repo-cleaner/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "M2 Repo Cleaner.app"

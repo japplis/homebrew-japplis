@@ -9,7 +9,7 @@ cask "screen-highlighter" do
 
   livecheck do
     url "https://www.japplis.com/screen-highlighter/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Screen Highlighter.app"

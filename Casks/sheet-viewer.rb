@@ -9,7 +9,7 @@ cask "sheet-viewer" do
 
   livecheck do
     url "https://www.japplis.com/sheet-viewer/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Sheet Viewer.app"

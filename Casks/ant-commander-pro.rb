@@ -9,7 +9,7 @@ cask "ant-commander-pro" do
 
   livecheck do
     url "https://www.antcommander.com/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Ant Commander Pro.app"

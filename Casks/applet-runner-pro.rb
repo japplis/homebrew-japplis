@@ -9,7 +9,7 @@ cask "applet-runner-pro" do
 
   livecheck do
     url "https://www.japplis.com/applet-runner/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Applet Runner Pro.app"

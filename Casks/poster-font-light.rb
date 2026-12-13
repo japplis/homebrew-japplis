@@ -9,7 +9,7 @@ cask "poster-font-light" do
 
   livecheck do
     url "https://www.japplis.com/poster-font/light/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Poster Font Light.app"

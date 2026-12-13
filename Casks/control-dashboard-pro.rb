@@ -9,7 +9,7 @@ cask "control-dashboard-pro" do
 
   livecheck do
     url "https://www.japplis.com/control-dashboard/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Control Dashboard Pro.app"

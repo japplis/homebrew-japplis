@@ -9,7 +9,7 @@ cask "japplis-watch-pro" do
 
   livecheck do
     url "https://www.japplis.com/watch/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Japplis Watch Pro.app"

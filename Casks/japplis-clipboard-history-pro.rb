@@ -9,7 +9,7 @@ cask "japplis-clipboard-history-pro" do
 
   livecheck do
     url "https://www.japplis.com/clipboard-history/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Japplis Clipboard History Pro.app"

@@ -2,14 +2,13 @@ name: brew test-bot
 on:
   push:
     branches:
-      - main
+      - master
   pull_request:
 jobs:
   test-bot:
-    strategy:
-      matrix:
-        os: [ubuntu-22.04, macos-14]
-    runs-on: ${{ matrix.os }}
+    runs-on: macos-latest
+    permissions:
+      contents: read
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
@@ -33,12 +32,5 @@ jobs:
 
       - run: brew test-bot --only-tap-syntax
 
-      - run: brew test-bot --only-formulae
-        if: github.event_name == 'pull_request'
-
-      - name: Upload bottles as artifact
-        if: always() && github.event_name == 'pull_request'
-        uses: actions/upload-artifact@main
-        with:
-          name: bottles
-          path: '*.bottle.*'
+      - name: Audit casks
+        run: brew audit --cask --tap="$GITHUB_REPOSITORY"

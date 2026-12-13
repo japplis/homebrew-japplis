@@ -9,7 +9,7 @@ cask "post-on-screen-pro" do
 
   livecheck do
     url "https://www.japplis.com/post-on-screen/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Post On Screen Pro.app"

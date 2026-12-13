@@ -9,7 +9,7 @@ cask "directory-crop" do
 
   livecheck do
     url "https://www.japplis.com/directory-crop/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Directory Crop.app"

@@ -9,7 +9,7 @@ cask "screenshot-crop" do
 
   livecheck do
     url "https://www.japplis.com/screenshot-crop/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Screenshot Crop.app"

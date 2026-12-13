@@ -4,12 +4,12 @@ cask "tree-data-explorer" do
 
   url "https://www.japplis.com/tree-data-explorer/versions/TreeDataExplorer-#{version}.dmg"
   name "Tree Data Explorer"
-  desc "View XML, Yaml, JSON as tree"
+  desc "View XML, YAML, JSON as tree"
   homepage "https://www.japplis.com/tree-data-explorer/"
 
   livecheck do
     url "https://www.japplis.com/tree-data-explorer/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Tree Data Explorer.app"

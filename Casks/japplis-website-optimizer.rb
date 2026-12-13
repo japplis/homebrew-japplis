@@ -9,7 +9,7 @@ cask "japplis-website-optimizer" do
 
   livecheck do
     url "https://www.japplis.com/website-optimizer/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
 
   app "Japplis Website Optimizer.app"
