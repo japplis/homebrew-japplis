@@ -9,8 +9,10 @@ cask "japplis-pastel" do
 
   livecheck do
     url "https://www.japplis.com/decoration/pastel/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "Japplis Pastel.app"
 

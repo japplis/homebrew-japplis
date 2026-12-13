@@ -9,8 +9,10 @@ cask "the-desktop-watchmaker-widget" do
 
   livecheck do
     url "https://www.japplis.com/desktop-watchmaker/widget/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "The Desktop Watchmaker Widget.app"
 

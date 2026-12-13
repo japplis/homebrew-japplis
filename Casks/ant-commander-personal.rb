@@ -9,8 +9,10 @@ cask "ant-commander-personal" do
 
   livecheck do
     url "https://www.antcommander.com/personal/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "Ant Commander Personal.app"
 

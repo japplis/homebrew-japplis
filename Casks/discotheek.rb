@@ -9,8 +9,10 @@ cask "discotheek" do
 
   livecheck do
     url "https://www.japplis.com/discotheek/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "Discotheek.app"
 

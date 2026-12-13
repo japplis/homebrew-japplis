@@ -1,12 +1,12 @@
-# Japplis Japplis
+# Japplis Homebrew Tap
 
-## How do I install these formulae?
+## How do I install these casks?
 
-`brew install japplis/homebrew-japplis/<formula>`
+`brew install --cask japplis/japplis/<cask>`
 
-Or `brew tap japplis/homebrew-japplis` and then `brew install <formula>`.
+Or `brew tap japplis/japplis` and then `brew install --cask <cask>`.
 
-e.g. `brew install japplis/homebrew-japplis/ant-commander-pro`
+e.g. `brew install --cask japplis/japplis/ant-commander-pro`
 
 ## Documentation
 

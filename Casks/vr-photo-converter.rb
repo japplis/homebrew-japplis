@@ -9,8 +9,10 @@ cask "vr-photo-converter" do
 
   livecheck do
     url "https://www.japplis.com/virtual-reality/vr-photo-converter/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "VR Photo Converter.app"
 

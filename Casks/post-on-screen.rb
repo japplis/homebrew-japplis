@@ -9,8 +9,10 @@ cask "post-on-screen" do
 
   livecheck do
     url "https://www.japplis.com/post-on-screen/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "Post On Screen.app"
 

@@ -9,8 +9,10 @@ cask "screen-highlighter-pro" do
 
   livecheck do
     url "https://www.japplis.com/screen-highlighter/pro/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "Screen Highlighter Pro.app"
 

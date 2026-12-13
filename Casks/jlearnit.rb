@@ -9,8 +9,10 @@ cask "jlearnit" do
 
   livecheck do
     url "https://www.jlearnit.com/version.txt"
-    regex(/^[0-9a-z.-]+$/i)
+    regex(/^([0-9a-z.-]+)$/i)
   end
+
+  depends_on :macos
 
   app "JLearnIt.app"
 
